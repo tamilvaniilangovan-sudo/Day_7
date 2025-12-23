@@ -1,0 +1,48 @@
+1.package Assignmnt7;
+class MethodOverloading {
+
+    // Method with two integers
+    void add(int a, int b) {
+        System.out.println("Sum = " + (a + b));
+    }
+
+    // Method with three integers
+    void add(int a, int b, int c) {
+        System.out.println("Sum = " + (a + b + c));
+    }
+
+    public static void main(String[] args) {
+        MethodOverloading obj = new MethodOverloading();
+        obj.add(10, 20);
+        obj.add(5, 10, 15);
+    }
+}
+
+	
+2.package Assignmnt7;
+  class Person {
+    void Studying() {
+        System.out.println("Person is studying");
+    }
+    void Working() {
+        System.out.println("Person is working");
+    }
+}
+class Student extends Person {
+    void show() {
+        Studying();
+    }
+}
+class Employee extends Person {
+    void show() {
+        Working();
+    }
+}
+public class Main {
+	public static void main(String[] args) {
+        Student s = new Student();
+        s.show();
+        Employee e = new Employee();
+        e.show();
+    }
+}
